@@ -1,0 +1,70 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Секреты — НИКОГДА не коммитить!
+.env
+.env.local
+.env.*.local
+
+# Кеш Python и скомпилированные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Кеш инструментов
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Покрытие тестов
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Сборка / дистрибутивы
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Локальные базы данных
+*.sqlite
+*.sqlite3
+*.db
+qdrant_storage/
+
+# ML-модели и веса (обычно очень большие)
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pt
+*.bin
+
+# Логи
+*.log
+logs/
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+
+# Настройки редакторов
+.vscode/
+.idea/
+*.swp
+*~
+
+# Системные файлы
+.DS_Store
+Thumbs.db
