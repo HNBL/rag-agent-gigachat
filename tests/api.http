@@ -1,0 +1,12 @@
+@host = http://localhost:8000
+
+### Проверка работоспособности
+GET {{host}}/
+
+### Тестовый чат-запрос
+POST {{host}}/chat
+Content-Type: application/json
+
+{
+  "message": "Можно ли провезти собаку в салоне?"
+}
