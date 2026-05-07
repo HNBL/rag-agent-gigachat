@@ -1,3 +1,5 @@
+from typing import Dict, List, Optional
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
@@ -13,12 +15,12 @@ app = FastAPI(
 
 class ChatRequest(BaseModel):
     message: str = Field(..., min_length=1, max_length=2000)
-    history: list[dict] | None = None
+    history: Optional[List[Dict]] = None
 
 
 class ChatResponse(BaseModel):
     answer: str
-    sources: list[dict]
+    sources: List[Dict]
 
 
 @app.get("/")

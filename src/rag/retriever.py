@@ -30,12 +30,12 @@ class Retriever:
             normalize_embeddings=True,
         ).tolist()
 
-        results = self.client.search(
+        results = self.client.query_points(
             collection_name=self.collection,
-            query_vector=vec,
+            query=vec,
             limit=top_k,
             score_threshold=score_threshold,
-        )
+        ).points
         return [
             Snippet(
                 text=r.payload["text"],

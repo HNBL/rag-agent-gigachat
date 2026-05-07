@@ -1,12 +1,44 @@
 @host = http://localhost:8000
 
-### Проверка работоспособности
+### Здоровье
 GET {{host}}/
 
-### Тестовый чат-запрос
+### Багаж
 POST {{host}}/chat
 Content-Type: application/json
 
 {
-  "message": "Можно ли провезти собаку в салоне?"
+  "message": "Сколько килограмм багажа можно взять с собой по тарифу Лайт?"
+}
+
+### Животные
+POST {{host}}/chat
+Content-Type: application/json
+
+{
+  "message": "Можно ли взять кошку в салон самолёта?"
+}
+
+### Дети
+POST {{host}}/chat
+Content-Type: application/json
+
+{
+  "message": "Со скольки лет ребёнок может летать один?"
+}
+
+### Возврат
+POST {{host}}/chat
+Content-Type: application/json
+
+{
+  "message": "Как вернуть невозвратный билет если я заболел?"
+}
+
+### Out-of-scope (проверка честности бота)
+POST {{host}}/chat
+Content-Type: application/json
+
+{
+  "message": "Какая погода завтра в Сочи?"
 }
